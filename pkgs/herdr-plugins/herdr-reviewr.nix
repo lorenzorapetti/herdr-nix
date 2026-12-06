@@ -4,7 +4,10 @@
   fetchFromGitHub,
   rustPlatform,
   makeWrapper,
+  pkg-config,
   git,
+  libgit2,
+  oniguruma,
 }: let
   version = "0.47.0";
 
@@ -34,7 +37,8 @@
       git -c user.name=nix -c user.email=nix@localhost commit -qm source
     '';
 
-    nativeBuildInputs = [makeWrapper];
+    nativeBuildInputs = [makeWrapper pkg-config];
+    buildInputs = [libgit2 oniguruma];
     # Diffs come from git; suffixed so the user's own git still wins.
     postInstall = ''
       wrapProgram $out/bin/herdr-reviewr --suffix PATH : ${lib.makeBinPath [git]}
