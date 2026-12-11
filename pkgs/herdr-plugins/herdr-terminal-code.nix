@@ -5,13 +5,13 @@
   fetchFromGitHub,
   makeWrapper,
 }: let
-  version = "0.4.3";
+  version = "0.4.7";
 
   src = fetchFromGitHub {
     owner = "zenbu-labs";
     repo = "terminal-code";
     rev = "v${version}";
-    hash = "sha256-AanxPsn7YE5MD46Nr3Tzdo2tg3/GNK3Yn/ZZxhZlW5M=";
+    hash = "sha256-dr+nY0HT/J686FlGQyBD72OdPqMQvdBK2mnckY9QoBo=";
   };
 
   prebuiltRelease = callPackage ./prebuilt-release.nix {};
@@ -57,10 +57,10 @@
     electron = true;
     url = target: "https://tode-releases.zenbu-labs.workers.dev/dl/stable/v${version}/tode-${target}.tar.gz";
     releaseHashes = {
-      x86_64-linux = "sha256-LgsSMhy4PDtCuEUW8punlhiRUxTEWawWJ1zDPpw0AFE=";
-      aarch64-linux = "sha256-cI7dX+dqspFUGOiLwe/lZUncNEahhkXRlNZzro1ggBw=";
-      x86_64-darwin = "sha256-FE/X0+JeU/1PGrrGhgzX9UXBMoAjrPvDaRtIjsm//3Q=";
-      aarch64-darwin = "sha256-6ikueIHvB2zNo8kAx+nd7JDoqADRtXS5MCwPEMNyqCc=";
+      x86_64-linux = "sha256-gh0S1R3NtZUzNJDF/7YbK8o4vSqDiBJV6hI4p6Td2GU=";
+      aarch64-linux = "sha256-a9rQiO0i+b6Q4TDX4TjiZu//gFrOIVHbK5VmKXXbxNk=";
+      x86_64-darwin = "sha256-InD63ycT5yQtatsiFVaTViRrkDl0AWOySl4OuAlm2dI=";
+      aarch64-darwin = "sha256-4rI01jpHUHF3kFY2G12xLZyUnmG7o2TPNaI1j5IMVEs=";
     };
 
     nativeBuildInputs = [makeWrapper];
