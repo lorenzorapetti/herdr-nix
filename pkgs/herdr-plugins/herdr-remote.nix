@@ -7,13 +7,13 @@
 }:
 mkHerdrPlugin rec {
   pname = "herdr-remote";
-  version = "0.8.1";
+  version = "0.9.0";
 
   src = fetchFromGitHub {
     owner = "dcolinmorgan";
     repo = "herdr-remote";
     rev = "v${version}";
-    hash = "sha256-D1bqHgIRumsSS8ejleC+RH0CUp2Uyr+2MNWSMy9NTHs=";
+    hash = "sha256-jgwuS5AfyKdiJc/NG/9HXrXqdQ6k6pE203hcV8jAVcs=";
   };
 
   # The hook only forwards events to the relay over UDP, with the standard

@@ -7,19 +7,19 @@
   gnugrep,
   gnused,
 }: let
-  version = "1.8.0";
+  version = "2.0.0";
 
   src = fetchFromGitHub {
     owner = "eugenioenko";
     repo = "ttt";
     rev = "v${version}";
-    hash = "sha256-ousuIOWk3TRvPB3cilTXHhhAia0Hn+MUykr7uotA7f8=";
+    hash = "sha256-PWYV9b3/VR9gMjFAUFfmwsyRMhHKDjJ6i3/vXaDN1rM=";
   };
 
   ttt = buildGoModule {
     pname = "ttt";
     inherit version src;
-    vendorHash = "sha256-DUyYhsMzjyhW2vtMRkSUKVBvcgJYZi5iUNVKw48l3+Q=";
+    vendorHash = "sha256-dpkWm/QN6pejOCEljLqcYWV1MoDK3IOZGTy7ycxrffY=";
 
     subPackages = ["cmd/ttt"];
     ldflags = ["-s" "-w" "-X main.version=${version}"];
