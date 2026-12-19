@@ -7,19 +7,19 @@
   bun,
   nodejs,
 }: let
-  version = "0.8.6";
+  version = "0.8.19";
 
   src = fetchFromGitHub {
     owner = "powerfooI";
     repo = "roamgate";
     rev = "v${version}";
-    hash = "sha256-8GDvooaPE5af3ScOQ2ni0l7J8e3HF1KJ5Gk9i3IHOlQ=";
+    hash = "sha256-eEBnWrhasdF6XJ1bo8ER0+lbCw8+TADjBLzk9EbS9eM=";
   };
 
   node-modules = fetchBunDeps {
     pname = "roamgate";
     inherit version src;
-    hash = "sha256-d5dohFdW0pbd96kWZxiWv4nyZrYxjMACgYG8+7KjSf0=";
+    hash = "sha256-CvhxsbFma9WRV9BOwbuD+haEj9FvYgS02noAdkniFZ8=";
   };
 
   # Upstream downloads the release binary into server/ from a [[build]] hook,
