@@ -7,13 +7,13 @@
   hunk,
   nodejs,
 }: let
-  version = "0.5.0";
+  version = "0.5.2";
 
   src = fetchFromGitHub {
     owner = "jhochenbaum";
     repo = "herdr-hunk-diff";
     rev = "v${version}";
-    hash = "sha256-aDsq1BKmaYl50HfqJywFZZxpVfmKGs1JHJyoMiRSnIM=";
+    hash = "sha256-pfpRzUwLNOjMt34wwFtaL2BDUVWdKHIZ5h/VZsNuCfg=";
   };
 
   # Upstream's [[build]] steps install the npm dependencies and compile dist/,
@@ -21,7 +21,7 @@
   build = buildNpmPackage {
     pname = "herdr-hunk-diff-build";
     inherit version src;
-    npmDepsHash = "sha256-Gf1s4r43CPQaj+LgFJH3z82J2cYsIgZWUEVVJx8sJks=";
+    npmDepsHash = "sha256-dW0tjhj5RbZp+H35xrpNE7IU1+nJgh+CakkYzeiyxSI=";
 
     doCheck = true;
     nativeCheckInputs = [git];

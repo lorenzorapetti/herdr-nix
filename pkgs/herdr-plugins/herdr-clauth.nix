@@ -7,19 +7,19 @@
   gnugrep,
   gnused,
 }: let
-  version = "0.17.0";
+  version = "0.20.1";
 
   src = fetchFromGitHub {
     owner = "uwuclxdy";
     repo = "clauth";
     rev = "v${version}";
-    hash = "sha256-hbiBVUMZ0RO1+JqohtlwJ+NpBOl/jOZpkVDdEHShuNs=";
+    hash = "sha256-wXhYJt428hLM73LVTMfUxMXqzjl9yvqYywYm49JTCEI=";
   };
 
   clauth = rustPlatform.buildRustPackage {
     pname = "clauth";
     inherit version src;
-    cargoHash = "sha256-A897WAfqn5YP09b1IKo8wV4avzzjNm6wUJ2tL6hHLE0=";
+    cargoHash = "sha256-B+Zyepz4GayxComLarDQThuO/ZyJu0MFQxJXV8bR48E=";
 
     # Dozens of the oauth and scheduler tests stall for minutes each in the
     # sandbox; the suite didn't finish within half an hour.

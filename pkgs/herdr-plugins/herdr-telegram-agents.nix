@@ -5,13 +5,13 @@
   buildGoModule,
   go_1_27,
 }: let
-  version = "0.17.4";
+  version = "0.18.1";
 
   src = fetchFromGitHub {
     owner = "permgps";
     repo = "herdr-telegram-agents";
     rev = "v${version}";
-    hash = "sha256-nRTQfx0PWIt30CtBmoVA/I40rgYwvxP4w+8wulqdgJI=";
+    hash = "sha256-utuH2+F4n4sbxjGWD6xzLg451al/pySUk8ChH6NAFHI=";
   };
 
   # Upstream downloads the release binary into bin/ from a [[build]] hook,

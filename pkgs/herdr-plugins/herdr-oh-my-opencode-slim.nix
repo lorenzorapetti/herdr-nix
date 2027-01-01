@@ -5,13 +5,13 @@
 }:
 mkHerdrPlugin rec {
   pname = "herdr-oh-my-opencode-slim";
-  version = "3.0.5";
+  version = "3.0.11";
 
   src = fetchFromGitHub {
     owner = "alvinunreal";
     repo = "oh-my-opencode-slim";
     rev = "v${version}";
-    hash = "sha256-kfMuSUbC5q3EPfxAcPlIkF13mgOQy0LjkCUWBmedoxA=";
+    hash = "sha256-ZB31bHVdH/BO3p+N6aCe8yJEouS35zNtFSXqccMxN68=";
   };
 
   # The manifest declares no actions, panes or events: the herdr side lives in
