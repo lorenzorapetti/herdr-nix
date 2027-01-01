@@ -8,13 +8,13 @@
   curl,
   gawk,
 }: let
-  version = "0.5.22";
+  version = "0.5.33";
 
   src = fetchFromGitHub {
     owner = "senna-lang";
     repo = "herdr-agent-usage";
     rev = "v${version}";
-    hash = "sha256-cRDcEZyTIzEpmr1t73Hl4g3l+MjgA9YUVt6mwgy7zfk=";
+    hash = "sha256-dq0ozyrYo0fwzM/N6HpuRRYd1OcPhNhwuwYCY2msZTA=";
   };
 
   # Upstream's [[build]] step runs `go build` or downloads a release binary into
@@ -22,7 +22,7 @@
   usagebar = buildGoModule {
     pname = "usagebar";
     inherit version src;
-    vendorHash = "sha256-JP3q+6jFY7U80a6zS/3gEIWgmH+YkvUEsvOQa3rMWEA=";
+    vendorHash = "sha256-bCrVsdQb2t3UtDx4tGr/WOKjQ7REmZolpV+EvmCsFBA=";
 
     subPackages = ["cmd/usagebar"];
 

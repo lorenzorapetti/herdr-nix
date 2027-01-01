@@ -11,13 +11,13 @@
   rsync,
   writeShellScript,
 }: let
-  version = "0.78.1";
+  version = "0.86.0";
 
   src = fetchFromGitHub {
     owner = "openclaw";
     repo = "crabbox";
     rev = "v${version}";
-    hash = "sha256-p294anvkTdU+Q1VKStZqZs4SJg/RY8rzJzzYTDkLGPo=";
+    hash = "sha256-FCNK3RVAzMdU0ZWZmh6VoAqjOgPtPOnHZnMh0y9bqDE=";
   };
 
   # A CLI-only build, like `go install`: the release's offline runtime pack is
@@ -25,7 +25,7 @@
   crabbox = buildGoModule {
     pname = "crabbox";
     inherit version src;
-    vendorHash = "sha256-cIPBACn34PRm4m32HUL1BWafkib+fBt9lfpDOYySDfg=";
+    vendorHash = "sha256-HD6F7xZlEmJnvLuNW6wUbRuDuvCvqtm28hW3yyTbEG8=";
 
     subPackages = ["cmd/crabbox"];
     env.CGO_ENABLED = 0;
